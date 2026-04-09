@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UrbanCart | Ecommerce Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light site-navbar sticky-top">
+      <div class="container py-2">
+        <a class="navbar-brand brand-mark" href="#">UrbanCart</a>
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto mb-3 mb-lg-0 gap-lg-3">
+            <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+            <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+            <li class="nav-item"><a class="nav-link" href="#offers">Offers</a></li>
+            <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2">
+            <button class="btn icon-btn" type="button" aria-label="Search">
+              <i class="bi bi-search"></i>
+            </button>
+            <button class="btn icon-btn" type="button" aria-label="Wishlist">
+              <i class="bi bi-heart"></i>
+            </button>
+            <button class="btn cart-btn" type="button">
+              <i class="bi bi-bag me-2"></i>Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero-section" id="home">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <span class="hero-tag">New season collection 2026</span>
+            <h1 class="display-4 fw-bold hero-title">
+              Shop smarter with styles that turn heads.
+            </h1>
+            <p class="hero-copy">
+              Discover premium fashion, everyday essentials, and trending picks
+              all in one modern shopping experience built for comfort and style.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a href="#products" class="btn hero-primary-btn px-4 py-3">Shop now</a>
+              <a href="#categories" class="btn hero-secondary-btn px-4 py-3"
+                >Explore categories</a
+              >
+            </div>
+            <div class="row text-center hero-stats g-3 mt-4">
+              <div class="col-4">
+                <div class="stat-card">
+                  <h3>12k+</h3>
+                  <p>Happy buyers</p>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="stat-card">
+                  <h3>800+</h3>
+                  <p>Premium products</p>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="stat-card">
+                  <h3>4.9</h3>
+                  <p>Store rating</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-visual">
+              <div class="hero-sale-card">
+                <span>Weekend offer</span>
+                <h2>Up to 50% off</h2>
+                <p>On jackets, sneakers, bags and daily wear picks.</p>
+              </div>
+              <div class="hero-panel hero-panel-top">
+                <p>Trending fit</p>
+                <h3>Minimal Streetwear</h3>
+              </div>
+              <div class="hero-panel hero-panel-bottom">
+                <i class="bi bi-truck"></i>
+                <div>
+                  <h4>Free shipping</h4>
+                  <p>On orders above Rs. 999</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="quick-search py-4">
+      <div class="container">
+        <div class="search-shell">
+          <div class="row align-items-center g-3">
+            <div class="col-lg-8">
+              <div class="input-group search-input-group">
+                <span class="input-group-text"><i class="bi bi-search"></i></span>
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Search for shoes, hoodies, accessories..."
+                />
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="d-flex flex-wrap gap-2 justify-content-lg-end">
+                <span class="search-chip">Sneakers</span>
+                <span class="search-chip">Bags</span>
+                <span class="search-chip">Watches</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5" id="categories">
+      <div class="container">
+        <div class="section-heading">
+          <span>Top picks</span>
+          <h2>Trending categories</h2>
+          <p>Browse the sections shoppers are loving most this week.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-3">
+            <article class="category-card h-100">
+              <div class="category-icon"><i class="bi bi-bag-heart"></i></div>
+              <h3>Fashion</h3>
+              <p>Everyday outfits, elevated basics, and premium looks.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="category-card h-100">
+              <div class="category-icon"><i class="bi bi-watch"></i></div>
+              <h3>Accessories</h3>
+              <p>Statement watches, belts, shades, and must-have add-ons.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="category-card h-100">
+              <div class="category-icon"><i class="bi bi-phone"></i></div>
+              <h3>Gadgets</h3>
+              <p>Smart tech that blends style, speed, and convenience.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="category-card h-100">
+              <div class="category-icon"><i class="bi bi-stars"></i></div>
+              <h3>Beauty</h3>
+              <p>Self-care products curated for daily confidence and glow.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 featured-products" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <span>Featured collection</span>
+          <h2>Best selling products</h2>
+          <p>Clean, modern product cards built fully with Bootstrap grid.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-3">
+            <article class="product-card h-100">
+              <span class="product-badge">Hot</span>
+              <div class="product-image product-one"></div>
+              <div class="product-content">
+                <h3>Urban Runner</h3>
+                <p>Lightweight sneakers for all-day comfort.</p>
+                <div class="product-meta">
+                  <strong>Rs. 2,999</strong>
+                  <button class="btn product-btn">Add to cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="product-card h-100">
+              <span class="product-badge sale">Sale</span>
+              <div class="product-image product-two"></div>
+              <div class="product-content">
+                <h3>Classic Leather Bag</h3>
+                <p>Minimal design with premium finish and storage.</p>
+                <div class="product-meta">
+                  <strong>Rs. 4,499</strong>
+                  <button class="btn product-btn">Add to cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="product-card h-100">
+              <span class="product-badge">New</span>
+              <div class="product-image product-three"></div>
+              <div class="product-content">
+                <h3>Smart Chrono Watch</h3>
+                <p>Bold design with fitness and message tracking.</p>
+                <div class="product-meta">
+                  <strong>Rs. 5,999</strong>
+                  <button class="btn product-btn">Add to cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="product-card h-100">
+              <span class="product-badge sale">-30%</span>
+              <div class="product-image product-four"></div>
+              <div class="product-content">
+                <h3>Cozy Hoodie</h3>
+                <p>Soft fabric, modern fit, and daily comfort wear.</p>
+                <div class="product-meta">
+                  <strong>Rs. 1,999</strong>
+                  <button class="btn product-btn">Add to cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="offer-section py-5" id="offers">
+      <div class="container">
+        <div class="row align-items-center g-4 promo-banner">
+          <div class="col-lg-7">
+            <span class="offer-tag">Limited time deal</span>
+            <h2>Upgrade your wardrobe before the next drop sells out.</h2>
+            <p>
+              Join thousands of shoppers getting premium products, fast delivery,
+              and exclusive deals every weekend.
+            </p>
+          </div>
+          <div class="col-lg-5 text-lg-end">
+            <a href="#products" class="btn hero-primary-btn px-4 py-3">Grab the deal</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5" id="reviews">
+      <div class="container">
+        <div class="section-heading">
+          <span>Customer voices</span>
+          <h2>What people say</h2>
+          <p>Social proof makes your ecommerce design feel more realistic.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="review-card h-100">
+              <div class="review-stars">★★★★★</div>
+              <p>
+                Clean design, fast checkout, and the product quality was even
+                better than expected.
+              </p>
+              <h3>Riya Sharma</h3>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="review-card h-100">
+              <div class="review-stars">★★★★★</div>
+              <p>
+                The categories are easy to browse and the featured section looks
+                really professional.
+              </p>
+              <h3>Aditya Verma</h3>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="review-card h-100">
+              <div class="review-stars">★★★★★</div>
+              <p>
+                I loved the offer banner and product cards. It feels like a real
+                brand website.
+              </p>
+              <h3>Sneha Kapoor</h3>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer py-5">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-4">
+            <h2 class="brand-mark footer-brand">UrbanCart</h2>
+            <p>
+              Your one-stop store for stylish living, daily essentials, and
+              bold trends.
+            </p>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h3>Shop</h3>
+            <ul class="footer-links">
+              <li><a href="#products">Men</a></li>
+              <li><a href="#products">Women</a></li>
+              <li><a href="#products">Accessories</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h3>Support</h3>
+            <ul class="footer-links">
+              <li><a href="#reviews">Reviews</a></li>
+              <li><a href="#offers">Offers</a></li>
+              <li><a href="#home">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h3>Newsletter</h3>
+            <div class="input-group footer-input">
+              <input type="email" class="form-control" placeholder="Enter your email" />
+              <button class="btn hero-primary-btn" type="button">Subscribe</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
