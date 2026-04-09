@@ -3,11 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>UrbanCart | Ecommerce Store</title>
+    <title>Exomars | Indian Ecommerce Marketplace</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link
@@ -23,9 +23,20 @@
     <link rel="stylesheet" href="index.css" />
   </head>
   <body>
-    <nav class="navbar navbar-expand-lg navbar-light site-navbar sticky-top">
+    <div class="top-strip py-2 small">
+      <div class="container d-flex flex-wrap justify-content-between gap-2">
+        <span><i class="bi bi-geo-alt me-1"></i>Delivering across India</span>
+        <div class="d-flex flex-wrap gap-3">
+          <span>Free delivery above Rs. 599</span>
+          <span>Easy 7-day returns</span>
+          <span>UPI, Cards, COD</span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top border-bottom">
       <div class="container py-2">
-        <a class="navbar-brand brand-mark" href="#">UrbanCart</a>
+        <a class="navbar-brand fw-bold brand-mark" href="#home">Exomars</a>
         <button
           class="navbar-toggler border-0"
           type="button"
@@ -38,21 +49,32 @@
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="mainNav">
-          <ul class="navbar-nav mx-auto mb-3 mb-lg-0 gap-lg-3">
-            <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <form class="mx-lg-4 my-3 my-lg-0 flex-grow-1">
+            <div class="input-group search-bar">
+              <span class="input-group-text bg-white border-0 ps-3">
+                <i class="bi bi-search"></i>
+              </span>
+              <input
+                type="search"
+                class="form-control border-0"
+                placeholder="Search for mobiles, fashion, groceries, electronics..."
+              />
+            </div>
+          </form>
+          <ul class="navbar-nav align-items-lg-center gap-lg-2 ms-auto">
             <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+            <li class="nav-item"><a class="nav-link" href="#deals">Deals</a></li>
             <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
-            <li class="nav-item"><a class="nav-link" href="#offers">Offers</a></li>
-            <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+            <li class="nav-item"><a class="nav-link" href="#features">Why Us</a></li>
           </ul>
-          <div class="d-flex align-items-center gap-2">
-            <button class="btn icon-btn" type="button" aria-label="Search">
-              <i class="bi bi-search"></i>
+          <div class="d-flex align-items-center gap-2 ms-lg-3 mt-3 mt-lg-0">
+            <button class="btn btn-light icon-btn" type="button" aria-label="Account">
+              <i class="bi bi-person"></i>
             </button>
-            <button class="btn icon-btn" type="button" aria-label="Wishlist">
+            <button class="btn btn-light icon-btn" type="button" aria-label="Wishlist">
               <i class="bi bi-heart"></i>
             </button>
-            <button class="btn cart-btn" type="button">
+            <button class="btn btn-dark px-3 rounded-pill" type="button">
               <i class="bi bi-bag me-2"></i>Cart
             </button>
           </div>
@@ -60,61 +82,73 @@
       </div>
     </nav>
 
-    <header class="hero-section" id="home">
+    <section class="category-menu py-3 border-bottom bg-white">
       <div class="container">
-        <div class="row align-items-center g-4">
-          <div class="col-lg-6">
-            <span class="hero-tag">New season collection 2026</span>
-            <h1 class="display-4 fw-bold hero-title">
-              Shop smarter with styles that turn heads.
-            </h1>
-            <p class="hero-copy">
-              Discover premium fashion, everyday essentials, and trending picks
-              all in one modern shopping experience built for comfort and style.
-            </p>
-            <div class="d-flex flex-wrap gap-3 mt-4">
-              <a href="#products" class="btn hero-primary-btn px-4 py-3">Shop now</a>
-              <a href="#categories" class="btn hero-secondary-btn px-4 py-3"
-                >Explore categories</a
-              >
+        <div class="row g-2 text-center small fw-semibold">
+          <div class="col-4 col-md-2"><a class="menu-link d-block py-2" href="#categories">Mobiles</a></div>
+          <div class="col-4 col-md-2"><a class="menu-link d-block py-2" href="#categories">Fashion</a></div>
+          <div class="col-4 col-md-2"><a class="menu-link d-block py-2" href="#categories">Electronics</a></div>
+          <div class="col-4 col-md-2"><a class="menu-link d-block py-2" href="#categories">Home</a></div>
+          <div class="col-4 col-md-2"><a class="menu-link d-block py-2" href="#categories">Beauty</a></div>
+          <div class="col-4 col-md-2"><a class="menu-link d-block py-2" href="#categories">Groceries</a></div>
+        </div>
+      </div>
+    </section>
+
+    <header class="py-4 py-lg-5" id="home">
+      <div class="container">
+        <div class="hero-banner rounded-5 p-4 p-lg-5">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-7">
+              <span class="badge rounded-pill hero-badge mb-3">Mega Summer Sale 2026</span>
+              <h1 class="display-5 fw-bold mb-3">India's smart shopping destination for fashion, gadgets, and daily needs.</h1>
+              <p class="lead mb-4">
+                Discover today's best deals, top Indian brands, fast delivery options,
+                and trusted payment methods in one modern ecommerce platform.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="#deals" class="btn btn-dark rounded-pill px-4 py-3">Shop deals</a>
+                <a href="#products" class="btn btn-outline-dark rounded-pill px-4 py-3">Explore products</a>
+              </div>
+              <div class="row g-3 mt-4">
+                <div class="col-6 col-md-3">
+                  <div class="stat-box rounded-4 text-center p-3 h-100">
+                    <h3 class="h4 fw-bold mb-1">50L+</h3>
+                    <p class="mb-0 small">Monthly shoppers</p>
+                  </div>
+                </div>
+                <div class="col-6 col-md-3">
+                  <div class="stat-box rounded-4 text-center p-3 h-100">
+                    <h3 class="h4 fw-bold mb-1">25k+</h3>
+                    <p class="mb-0 small">Products</p>
+                  </div>
+                </div>
+                <div class="col-6 col-md-3">
+                  <div class="stat-box rounded-4 text-center p-3 h-100">
+                    <h3 class="h4 fw-bold mb-1">4.8</h3>
+                    <p class="mb-0 small">Customer rating</p>
+                  </div>
+                </div>
+                <div class="col-6 col-md-3">
+                  <div class="stat-box rounded-4 text-center p-3 h-100">
+                    <h3 class="h4 fw-bold mb-1">24h</h3>
+                    <p class="mb-0 small">Express delivery</p>
+                  </div>
+                </div>
+              </div>
             </div>
-            <div class="row text-center hero-stats g-3 mt-4">
-              <div class="col-4">
-                <div class="stat-card">
-                  <h3>12k+</h3>
-                  <p>Happy buyers</p>
+            <div class="col-lg-5">
+              <div class="offer-card rounded-5 p-4">
+                <div class="deal-tag mb-3">Limited offer</div>
+                <h2 class="fw-bold mb-2">Up to 70% off</h2>
+                <p class="mb-4">On smartphones, sneakers, kitchen essentials, and beauty combos.</p>
+                <div class="mini-offer rounded-4 p-3 mb-3">
+                  <strong class="d-block">Bank Offer</strong>
+                  <span class="small">Instant 10% discount on SBI, HDFC, and ICICI cards</span>
                 </div>
-              </div>
-              <div class="col-4">
-                <div class="stat-card">
-                  <h3>800+</h3>
-                  <p>Premium products</p>
-                </div>
-              </div>
-              <div class="col-4">
-                <div class="stat-card">
-                  <h3>4.9</h3>
-                  <p>Store rating</p>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <div class="hero-visual">
-              <div class="hero-sale-card">
-                <span>Weekend offer</span>
-                <h2>Up to 50% off</h2>
-                <p>On jackets, sneakers, bags and daily wear picks.</p>
-              </div>
-              <div class="hero-panel hero-panel-top">
-                <p>Trending fit</p>
-                <h3>Minimal Streetwear</h3>
-              </div>
-              <div class="hero-panel hero-panel-bottom">
-                <i class="bi bi-truck"></i>
-                <div>
-                  <h4>Free shipping</h4>
-                  <p>On orders above Rs. 999</p>
+                <div class="mini-offer rounded-4 p-3">
+                  <strong class="d-block">Trending Now</strong>
+                  <span class="small">iPhone deals, ethnic wear, earbuds, grocery saver packs</span>
                 </div>
               </div>
             </div>
@@ -123,25 +157,112 @@
       </div>
     </header>
 
-    <section class="quick-search py-4">
+    <section class="py-4" id="categories">
       <div class="container">
-        <div class="search-shell">
-          <div class="row align-items-center g-3">
-            <div class="col-lg-8">
-              <div class="input-group search-input-group">
-                <span class="input-group-text"><i class="bi bi-search"></i></span>
-                <input
-                  type="text"
-                  class="form-control"
-                  placeholder="Search for shoes, hoodies, accessories..."
-                />
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <div>
+            <h2 class="h3 fw-bold mb-1">Shop By Category</h2>
+            <p class="text-secondary mb-0">Popular ecommerce categories used by Indian shoppers every day.</p>
+          </div>
+          <a href="#products" class="btn btn-sm btn-outline-dark rounded-pill">View all</a>
+        </div>
+        <div class="row g-3">
+          <div class="col-6 col-md-4 col-xl-2">
+            <article class="card category-card h-100 border-0 shadow-sm rounded-4 text-center">
+              <div class="card-body p-3 p-lg-4">
+                <div class="category-icon mx-auto mb-3"><i class="bi bi-phone"></i></div>
+                <h3 class="h6 fw-bold mb-1">Mobiles</h3>
+                <p class="small mb-0">Apple, Samsung, Realme</p>
               </div>
-            </div>
+            </article>
+          </div>
+          <div class="col-6 col-md-4 col-xl-2">
+            <article class="card category-card h-100 border-0 shadow-sm rounded-4 text-center">
+              <div class="card-body p-3 p-lg-4">
+                <div class="category-icon mx-auto mb-3"><i class="bi bi-bag"></i></div>
+                <h3 class="h6 fw-bold mb-1">Fashion</h3>
+                <p class="small mb-0">Kurti, jeans, shoes</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-6 col-md-4 col-xl-2">
+            <article class="card category-card h-100 border-0 shadow-sm rounded-4 text-center">
+              <div class="card-body p-3 p-lg-4">
+                <div class="category-icon mx-auto mb-3"><i class="bi bi-tv"></i></div>
+                <h3 class="h6 fw-bold mb-1">Electronics</h3>
+                <p class="small mb-0">TV, earbuds, laptops</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-6 col-md-4 col-xl-2">
+            <article class="card category-card h-100 border-0 shadow-sm rounded-4 text-center">
+              <div class="card-body p-3 p-lg-4">
+                <div class="category-icon mx-auto mb-3"><i class="bi bi-house-door"></i></div>
+                <h3 class="h6 fw-bold mb-1">Home</h3>
+                <p class="small mb-0">Furniture, decor, kitchen</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-6 col-md-4 col-xl-2">
+            <article class="card category-card h-100 border-0 shadow-sm rounded-4 text-center">
+              <div class="card-body p-3 p-lg-4">
+                <div class="category-icon mx-auto mb-3"><i class="bi bi-heart-pulse"></i></div>
+                <h3 class="h6 fw-bold mb-1">Beauty</h3>
+                <p class="small mb-0">Skincare and grooming</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-6 col-md-4 col-xl-2">
+            <article class="card category-card h-100 border-0 shadow-sm rounded-4 text-center">
+              <div class="card-body p-3 p-lg-4">
+                <div class="category-icon mx-auto mb-3"><i class="bi bi-basket"></i></div>
+                <h3 class="h6 fw-bold mb-1">Groceries</h3>
+                <p class="small mb-0">Daily household essentials</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-4" id="deals">
+      <div class="container">
+        <div class="section-panel rounded-5 p-4 p-lg-5">
+          <div class="row g-4 align-items-center">
             <div class="col-lg-4">
-              <div class="d-flex flex-wrap gap-2 justify-content-lg-end">
-                <span class="search-chip">Sneakers</span>
-                <span class="search-chip">Bags</span>
-                <span class="search-chip">Watches</span>
+              <span class="badge rounded-pill hero-badge mb-3">Today's deals</span>
+              <h2 class="h2 fw-bold mb-2">Best offers for Indian shoppers</h2>
+              <p class="text-secondary mb-0">
+                This section highlights discount banners, flash sale cards, and time-sensitive deals
+                commonly seen on ecommerce homepages like Amazon and Myntra.
+              </p>
+            </div>
+            <div class="col-lg-8">
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <div class="deal-box rounded-4 p-4 h-100">
+                    <span class="deal-chip mb-3 d-inline-block">Electronics</span>
+                    <h3 class="h5 fw-bold">Smartphone Fest</h3>
+                    <p class="mb-3">Save up to Rs. 12,000 on 5G phones and smartwatches.</p>
+                    <strong>From Rs. 9,999</strong>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="deal-box rounded-4 p-4 h-100">
+                    <span class="deal-chip mb-3 d-inline-block">Fashion</span>
+                    <h3 class="h5 fw-bold">Myntra-style Trend Sale</h3>
+                    <p class="mb-3">Buy 2 get 1 on kurtas, sneakers, handbags, and watches.</p>
+                    <strong>Min. 40% off</strong>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="deal-box rounded-4 p-4 h-100">
+                    <span class="deal-chip mb-3 d-inline-block">Grocery</span>
+                    <h3 class="h5 fw-bold">Daily Saver Packs</h3>
+                    <p class="mb-3">Rice, oil, atta, snacks, and cleaning combos at lower rates.</p>
+                    <strong>Extra 15% off</strong>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -149,107 +270,73 @@
       </div>
     </section>
 
-    <section class="py-5" id="categories">
+    <section class="py-4 py-lg-5" id="products">
       <div class="container">
-        <div class="section-heading">
-          <span>Top picks</span>
-          <h2>Trending categories</h2>
-          <p>Browse the sections shoppers are loving most this week.</p>
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <div>
+            <h2 class="h3 fw-bold mb-1">Featured Products</h2>
+            <p class="text-secondary mb-0">A product grid similar to Indian marketplace homepages.</p>
+          </div>
+          <a href="#features" class="btn btn-sm btn-outline-dark rounded-pill">See more</a>
         </div>
         <div class="row g-4">
           <div class="col-md-6 col-xl-3">
-            <article class="category-card h-100">
-              <div class="category-icon"><i class="bi bi-bag-heart"></i></div>
-              <h3>Fashion</h3>
-              <p>Everyday outfits, elevated basics, and premium looks.</p>
-            </article>
-          </div>
-          <div class="col-md-6 col-xl-3">
-            <article class="category-card h-100">
-              <div class="category-icon"><i class="bi bi-watch"></i></div>
-              <h3>Accessories</h3>
-              <p>Statement watches, belts, shades, and must-have add-ons.</p>
-            </article>
-          </div>
-          <div class="col-md-6 col-xl-3">
-            <article class="category-card h-100">
-              <div class="category-icon"><i class="bi bi-phone"></i></div>
-              <h3>Gadgets</h3>
-              <p>Smart tech that blends style, speed, and convenience.</p>
-            </article>
-          </div>
-          <div class="col-md-6 col-xl-3">
-            <article class="category-card h-100">
-              <div class="category-icon"><i class="bi bi-stars"></i></div>
-              <h3>Beauty</h3>
-              <p>Self-care products curated for daily confidence and glow.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="py-5 featured-products" id="products">
-      <div class="container">
-        <div class="section-heading">
-          <span>Featured collection</span>
-          <h2>Best selling products</h2>
-          <p>Clean, modern product cards built fully with Bootstrap grid.</p>
-        </div>
-        <div class="row g-4">
-          <div class="col-md-6 col-xl-3">
-            <article class="product-card h-100">
-              <span class="product-badge">Hot</span>
-              <div class="product-image product-one"></div>
-              <div class="product-content">
-                <h3>Urban Runner</h3>
-                <p>Lightweight sneakers for all-day comfort.</p>
-                <div class="product-meta">
-                  <strong>Rs. 2,999</strong>
-                  <button class="btn product-btn">Add to cart</button>
+            <article class="card product-card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+              <div class="product-thumb product-one"></div>
+              <div class="card-body p-4">
+                <span class="badge text-bg-danger rounded-pill mb-2">Best seller</span>
+                <h3 class="h5 fw-bold">iQOO Neo 5G</h3>
+                <p class="small text-secondary mb-2">AMOLED display, 256GB storage, fast charging</p>
+                <div class="mb-3">
+                  <strong class="fs-5">Rs. 24,999</strong>
+                  <span class="text-secondary text-decoration-line-through ms-2">Rs. 31,999</span>
                 </div>
+                <button class="btn btn-dark w-100 rounded-pill">Add to cart</button>
               </div>
             </article>
           </div>
           <div class="col-md-6 col-xl-3">
-            <article class="product-card h-100">
-              <span class="product-badge sale">Sale</span>
-              <div class="product-image product-two"></div>
-              <div class="product-content">
-                <h3>Classic Leather Bag</h3>
-                <p>Minimal design with premium finish and storage.</p>
-                <div class="product-meta">
-                  <strong>Rs. 4,499</strong>
-                  <button class="btn product-btn">Add to cart</button>
+            <article class="card product-card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+              <div class="product-thumb product-two"></div>
+              <div class="card-body p-4">
+                <span class="badge text-bg-warning rounded-pill mb-2">Fashion deal</span>
+                <h3 class="h5 fw-bold">Women's Ethnic Set</h3>
+                <p class="small text-secondary mb-2">Festive wear with dupatta and premium fabric blend</p>
+                <div class="mb-3">
+                  <strong class="fs-5">Rs. 1,499</strong>
+                  <span class="text-secondary text-decoration-line-through ms-2">Rs. 2,799</span>
                 </div>
+                <button class="btn btn-dark w-100 rounded-pill">Add to cart</button>
               </div>
             </article>
           </div>
           <div class="col-md-6 col-xl-3">
-            <article class="product-card h-100">
-              <span class="product-badge">New</span>
-              <div class="product-image product-three"></div>
-              <div class="product-content">
-                <h3>Smart Chrono Watch</h3>
-                <p>Bold design with fitness and message tracking.</p>
-                <div class="product-meta">
-                  <strong>Rs. 5,999</strong>
-                  <button class="btn product-btn">Add to cart</button>
+            <article class="card product-card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+              <div class="product-thumb product-three"></div>
+              <div class="card-body p-4">
+                <span class="badge text-bg-success rounded-pill mb-2">Home pick</span>
+                <h3 class="h5 fw-bold">Non-stick Cookware Set</h3>
+                <p class="small text-secondary mb-2">5-piece induction-friendly kitchen combo for families</p>
+                <div class="mb-3">
+                  <strong class="fs-5">Rs. 2,299</strong>
+                  <span class="text-secondary text-decoration-line-through ms-2">Rs. 3,999</span>
                 </div>
+                <button class="btn btn-dark w-100 rounded-pill">Add to cart</button>
               </div>
             </article>
           </div>
           <div class="col-md-6 col-xl-3">
-            <article class="product-card h-100">
-              <span class="product-badge sale">-30%</span>
-              <div class="product-image product-four"></div>
-              <div class="product-content">
-                <h3>Cozy Hoodie</h3>
-                <p>Soft fabric, modern fit, and daily comfort wear.</p>
-                <div class="product-meta">
-                  <strong>Rs. 1,999</strong>
-                  <button class="btn product-btn">Add to cart</button>
+            <article class="card product-card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+              <div class="product-thumb product-four"></div>
+              <div class="card-body p-4">
+                <span class="badge text-bg-primary rounded-pill mb-2">Daily essential</span>
+                <h3 class="h5 fw-bold">Groceries Combo Pack</h3>
+                <p class="small text-secondary mb-2">Atta, rice, oil, pulses, and snacks combo value pack</p>
+                <div class="mb-3">
+                  <strong class="fs-5">Rs. 899</strong>
+                  <span class="text-secondary text-decoration-line-through ms-2">Rs. 1,199</span>
                 </div>
+                <button class="btn btn-dark w-100 rounded-pill">Add to cart</button>
               </div>
             </article>
           </div>
@@ -257,61 +344,64 @@
       </div>
     </section>
 
-    <section class="offer-section py-5" id="offers">
+    <section class="py-4" id="features">
       <div class="container">
-        <div class="row align-items-center g-4 promo-banner">
-          <div class="col-lg-7">
-            <span class="offer-tag">Limited time deal</span>
-            <h2>Upgrade your wardrobe before the next drop sells out.</h2>
-            <p>
-              Join thousands of shoppers getting premium products, fast delivery,
-              and exclusive deals every weekend.
-            </p>
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-3">
+            <div class="card info-card h-100 border-0 shadow-sm rounded-4">
+              <div class="card-body p-4 text-center">
+                <div class="feature-icon mx-auto mb-3"><i class="bi bi-truck"></i></div>
+                <h3 class="h5 fw-bold">Fast Delivery</h3>
+                <p class="mb-0 small text-secondary">Same-day and next-day delivery in selected Indian cities.</p>
+              </div>
+            </div>
           </div>
-          <div class="col-lg-5 text-lg-end">
-            <a href="#products" class="btn hero-primary-btn px-4 py-3">Grab the deal</a>
+          <div class="col-md-6 col-xl-3">
+            <div class="card info-card h-100 border-0 shadow-sm rounded-4">
+              <div class="card-body p-4 text-center">
+                <div class="feature-icon mx-auto mb-3"><i class="bi bi-shield-check"></i></div>
+                <h3 class="h5 fw-bold">Secure Payments</h3>
+                <p class="mb-0 small text-secondary">Support for UPI, net banking, cards, wallets, and cash on delivery.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <div class="card info-card h-100 border-0 shadow-sm rounded-4">
+              <div class="card-body p-4 text-center">
+                <div class="feature-icon mx-auto mb-3"><i class="bi bi-arrow-repeat"></i></div>
+                <h3 class="h5 fw-bold">Easy Returns</h3>
+                <p class="mb-0 small text-secondary">Return or replace eligible products within 7 days of delivery.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <div class="card info-card h-100 border-0 shadow-sm rounded-4">
+              <div class="card-body p-4 text-center">
+                <div class="feature-icon mx-auto mb-3"><i class="bi bi-headset"></i></div>
+                <h3 class="h5 fw-bold">24/7 Support</h3>
+                <p class="mb-0 small text-secondary">Customer support available by chat, email, and helpline.</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="py-5" id="reviews">
+    <section class="py-5">
       <div class="container">
-        <div class="section-heading">
-          <span>Customer voices</span>
-          <h2>What people say</h2>
-          <p>Social proof makes your ecommerce design feel more realistic.</p>
-        </div>
-        <div class="row g-4">
-          <div class="col-md-4">
-            <article class="review-card h-100">
-              <div class="review-stars">★★★★★</div>
-              <p>
-                Clean design, fast checkout, and the product quality was even
-                better than expected.
+        <div class="app-banner rounded-5 p-4 p-lg-5">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <span class="badge rounded-pill hero-badge mb-3">App promotion</span>
+              <h2 class="h2 fw-bold mb-2">Download the Exomars shopping app</h2>
+              <p class="mb-0">
+                Get app-only offers, faster checkout, live order tracking, and wishlist alerts.
+                This is another common feature of modern Indian ecommerce platforms.
               </p>
-              <h3>Riya Sharma</h3>
-            </article>
-          </div>
-          <div class="col-md-4">
-            <article class="review-card h-100">
-              <div class="review-stars">★★★★★</div>
-              <p>
-                The categories are easy to browse and the featured section looks
-                really professional.
-              </p>
-              <h3>Aditya Verma</h3>
-            </article>
-          </div>
-          <div class="col-md-4">
-            <article class="review-card h-100">
-              <div class="review-stars">★★★★★</div>
-              <p>
-                I loved the offer banner and product cards. It feels like a real
-                brand website.
-              </p>
-              <h3>Sneha Kapoor</h3>
-            </article>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <button class="btn btn-dark rounded-pill px-4 py-3">Download now</button>
+            </div>
           </div>
         </div>
       </div>
@@ -319,35 +409,35 @@
 
     <footer class="site-footer py-5">
       <div class="container">
-        <div class="row g-4 align-items-start">
+        <div class="row g-4">
           <div class="col-lg-4">
-            <h2 class="brand-mark footer-brand">UrbanCart</h2>
-            <p>
-              Your one-stop store for stylish living, daily essentials, and
-              bold trends.
+            <h2 class="h4 fw-bold mb-3">Exomars</h2>
+            <p class="mb-0">
+              A Bootstrap-based Indian ecommerce homepage created for college submission,
+              inspired by the structure of Amazon, Myntra, and JioMart.
             </p>
           </div>
           <div class="col-6 col-lg-2">
-            <h3>Shop</h3>
+            <h3 class="h6 fw-bold mb-3">Shop</h3>
             <ul class="footer-links">
-              <li><a href="#products">Men</a></li>
-              <li><a href="#products">Women</a></li>
-              <li><a href="#products">Accessories</a></li>
+              <li><a href="#categories">Mobiles</a></li>
+              <li><a href="#categories">Fashion</a></li>
+              <li><a href="#categories">Groceries</a></li>
             </ul>
           </div>
           <div class="col-6 col-lg-2">
-            <h3>Support</h3>
+            <h3 class="h6 fw-bold mb-3">Help</h3>
             <ul class="footer-links">
-              <li><a href="#reviews">Reviews</a></li>
-              <li><a href="#offers">Offers</a></li>
-              <li><a href="#home">Contact</a></li>
+              <li><a href="#features">Delivery</a></li>
+              <li><a href="#features">Returns</a></li>
+              <li><a href="#features">Payments</a></li>
             </ul>
           </div>
           <div class="col-lg-4">
-            <h3>Newsletter</h3>
-            <div class="input-group footer-input">
-              <input type="email" class="form-control" placeholder="Enter your email" />
-              <button class="btn hero-primary-btn" type="button">Subscribe</button>
+            <h3 class="h6 fw-bold mb-3">Newsletter</h3>
+            <div class="input-group">
+              <input type="email" class="form-control" placeholder="Enter your email address" />
+              <button class="btn btn-light" type="button">Subscribe</button>
             </div>
           </div>
         </div>
