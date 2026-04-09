@@ -1,6 +1,6 @@
-# UrbanCart Ecommerce Website
+# ESHP Ecommerce Website
 
-UrbanCart is a responsive one-page ecommerce website built with HTML, CSS, and Bootstrap 5.
+ESHP is a responsive one-page ecommerce website built with HTML, CSS, and Bootstrap 5.
 
 ## Features
 
